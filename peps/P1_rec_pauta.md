@@ -123,7 +123,7 @@ A pesar de que la guía muestra una forma de resolver los ejercicios correctamen
 
 En general, por errores de cálculo se descuenta 0.05pt, y por errores conceptuales o en la aplicación de fórmulas 0.1pt.
 
-Cuando hay errores de cálculo o en la aplicación de fórmulas, primero se revisa si al corregirlos se obtendría la respuesta correcta. En dicho caso, solamente se asigna la nota máxima apenas descontando cada error de cálculo / fórmula.
+Cuando hay errores de cálculo o en la aplicación de fórmulas, primero se revisa si al corregirlos se obtendría la respuesta correcta. En dicho caso, se asigna la nota máxima descontando cada error de cálculo / fórmula.
 
 En caso contrario, o cuando hay errores conceptuales, o para respuestas incompletas, se parte de una base de cero puntos y se van sumando las puntuaciones parciales conforme la pauta. También se descuentan errores de cálculo o fórmula, pero nunca de tal forma que una nota parcial se vuelva negativa. Tampoco se descuenta por el mismo error más de una vez.
 
