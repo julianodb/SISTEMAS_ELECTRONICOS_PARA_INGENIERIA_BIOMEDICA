@@ -6,28 +6,29 @@ Nombre: __________________________________________
 
 Puntaje total: 6 pt. Justifique sus respuestas e indique unidades.
 
-1. En las mediciones de señales biomédicas, los cables de los sensores añaden resistencia y pueden captar ruido. Una solución es amplificar en el propio pad (electrodo activo). Para **cada configuración por separado**, calcule la ganancia respecto de $v_S$ y el voltaje de salida. Suponga operación lineal; la resistencia efectiva del cable se ha elegido con fines didácticos. (2 pt)
+1. Un equipo de adquisición dispone de tres amplificadores para amplificar la señal de un sensor. Se desea comparar los órdenes **1, 2, 3** y **3, 2, 1**. Para **cada configuración por separado**, calcule la ganancia respecto de $v_S$ y el voltaje de salida. Determine cuál de los dos órdenes permite obtener mayor amplificación. Suponga operación lineal. (2 pt)
 
-    - Sensor, cable y carga: $R_S=68\ k\Omega$, $R_c=150\ k\Omega$, $v_S=0.8\ mV$ y $R_L=15\ k\Omega$.
-    - Amplificador 1: $R_{i1}=68\ k\Omega$, $R_{o1}=200\ \Omega$, $A_{V_{NL1}}=12$.
-    - Amplificador 2: $R_{i2}=680\ k\Omega$, $R_{o2}=150\ \Omega$, $A_{V_{NL2}}=8$.
+    - Sensor y carga: $R_S=68\ k\Omega$, $v_S=0.8\ mV$ y $R_L=10\ k\Omega$.
+    - Amplificador 1: $R_{i1}=22\ k\Omega$, $R_{o1}=100\ \Omega$, $A_{V_{NL1}}=12$.
+    - Amplificador 2: $R_{i2}=100\ k\Omega$, $R_{o2}=1\ k\Omega$, $A_{V_{NL2}}=8$.
+    - Amplificador 3: $R_{i3}=1\ M\Omega$, $R_{o3}=10\ k\Omega$, $A_{V_{NL3}}=6$.
 
-    1. Configuración 1: cable antes del amplificador 1. (1 pt)
+    1. Configuración 1: orden 1, 2, 3 desde el sensor hacia la carga. (1 pt)
 
-       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_cable_antes.png" width="430">
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_amplificadores_123.png" width="550">
 
-       <table width="100%" height="430">
-       <tr><td valign="top">El cable se suma a la resistencia de la fuente antes de la primera etapa. $G_1=\frac{R_{i1}}{R_S+R_c+R_{i1}}A_{V_{NL1}}\frac{R_{i2}}{R_{o1}+R_{i2}}A_{V_{NL2}}\frac{R_L}{R_{o2}+R_L}$. <b>(+0,60 pt: 0,20 por cada divisor combinado con las ganancias)</b><br>$G_1=\frac{68}{68+150+68}\,12\,\frac{680}{0.2+680}\,8\,\frac{15}{0.15+15}\approx 22.59\ V/V$. Las resistencias se expresan en kΩ. <b>(+0,25 pt)</b><br>$v_o=G_1v_S\approx 18.07\ mV$. <b>(+0,15 pt)</b></td></tr>
+       <table width="100%" height="387">
+       <tr><td valign="top">Cada interfaz introduce un divisor de tensión. Con resistencias expresadas en kΩ:<br>$G_{123}=12\cdot8\cdot6\,\frac{22}{68+22}\,\frac{100}{0.1+100}\,\frac{1000}{1+1000}\,\frac{10}{10+10}$. <b>(+0,60 pt: 0,15 por cada divisor con las ganancias)</b><br>$G_{123}\approx 70.26\ V/V$. <b>(+0,25 pt)</b><br>$v_o=G_{123}v_S\approx 56.21\ mV$. <b>(+0,15 pt)</b></td></tr>
        </table>
 
        <div style="page-break-after: always;"></div>
 
-    2. Configuración 2: amplificador 1 junto al pad. (1 pt)
+    2. Configuración 2: orden 3, 2, 1 desde el sensor hacia la carga. (1 pt)
 
-       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_cable_despues.png" width="430">
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_amplificadores_321.png" width="550">
 
-       <table width="100%" height="765">
-       <tr><td valign="top">El cable se suma a $R_{o1}$ entre etapas. $G_2=\frac{R_{i1}}{R_S+R_{i1}}A_{V_{NL1}}\frac{R_{i2}}{R_{o1}+R_c+R_{i2}}A_{V_{NL2}}\frac{R_L}{R_{o2}+R_L}$. <b>(+0,60 pt: 0,20 por cada divisor combinado con las ganancias)</b><br>$G_2=\frac{68}{68+68}\,12\,\frac{680}{0.2+150+680}\,8\,\frac{15}{0.15+15}\approx 38.93\ V/V$. Las resistencias se expresan en kΩ. <b>(+0,25 pt)</b><br>$v_o=G_2v_S\approx 31.14\ mV$. <b>(+0,15 pt)</b></td></tr>
+       <table width="100%" height="744">
+       <tr><td valign="top">Con el orden 3, 2, 1 cambian todos los divisores de tensión:<br>$G_{321}=6\cdot8\cdot12\,\frac{1000}{68+1000}\,\frac{100}{10+100}\,\frac{22}{1+22}\,\frac{10}{0.1+10}$. <b>(+0,60 pt: 0,15 por cada divisor con las ganancias)</b><br>$G_{321}\approx 464.34\ V/V$. El orden 3, 2, 1 amplifica más: presenta mayor resistencia de entrada al sensor y menor resistencia de salida a la carga. <b>(+0,25 pt)</b><br>$v_o=G_{321}v_S\approx 371.47\ mV$. <b>(+0,15 pt)</b></td></tr>
        </table>
 
     <div style="page-break-after: always;"></div>
@@ -37,10 +38,10 @@ Puntaje total: 6 pt. Justifique sus respuestas e indique unidades.
 
     1. Determine el voltaje de salida $u$ para cada caso independiente: $v_E=0.35\ V$ y $v_E=0.75\ V$. (0,80 pt)
 
-       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_alarma_deteccion.png" width="350">
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_comparador_inversor.png" width="350">
 
        <table width="100%" height="484">
-       <tr><td valign="top">El divisor no está cargado porque la entrada ideal no consume corriente: $V_{ref}=5\frac{R_B}{R_A+R_B}$. <b>(+0,20 pt)</b><br>$V_{ref}=5\frac{20}{180+20}=0.50\ V$. <b>(+0,10 pt)</b><br>OA1 no tiene realimentación negativa. Para $v_E=0.35\ V$, $V_+\lt V_-$ y la salida alcanza el riel inferior. <b>(+0,15 pt)</b> Por tanto, $u=0\ V$. <b>(+0,10 pt)</b><br>Para $v_E=0.75\ V$, $V_+\gt V_-$ y la salida alcanza el riel superior. <b>(+0,15 pt)</b> Por tanto, $u=5\ V$. <b>(+0,10 pt)</b></td></tr>
+       <tr><td valign="top">La entrada ideal no consume corriente: $V_{ref}=5\frac{R_B}{R_A+R_B}$. <b>(+0,20 pt)</b><br>$V_{ref}=5\frac{20}{180+20}=0.50\ V$. <b>(+0,10 pt)</b><br>La señal está en la entrada inversora y OA1 no tiene realimentación negativa. Para $v_E=0.35\ V$, $V_+=0.50\ V\gt V_-$: la salida alcanza el riel superior. <b>(+0,15 pt)</b> Así, $u=5\ V$. <b>(+0,10 pt)</b><br>Para $v_E=0.75\ V$, $V_+\lt V_-$: la salida alcanza el riel inferior. <b>(+0,15 pt)</b> Así, $u=0\ V$. <b>(+0,10 pt)</b></td></tr>
        </table>
 
        <div style="page-break-after: always;"></div>
@@ -49,10 +50,10 @@ Puntaje total: 6 pt. Justifique sus respuestas e indique unidades.
 
        OA1 es ideal y se alimenta entre 0 y $+5\ V$; $R_A=180\ k\Omega$ y $R_B=20\ k\Omega$. La entrada es $v_E$ y la salida es $u$.
 
-       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_alarma_deteccion.png" width="350">
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_comparador_inversor.png" width="350">
 
        <table width="100%" height="478">
-       <tr><td valign="top">El estado bajo, $u=0\ V$, señala una amplitud inferior al umbral. <b>(+0,10 pt)</b><br>Si $v_E\lt V_{ref}$, la entrada no inversora queda a menor tensión que la inversora y la salida alcanza el riel inferior. <b>(+0,10 pt)</b></td></tr>
+       <tr><td valign="top">El estado alto, $u=5\ V$, señala una amplitud inferior al umbral. <b>(+0,10 pt)</b><br>Si $v_E\lt V_{ref}$, la entrada inversora queda a menor tensión que la no inversora y la salida alcanza el riel superior. <b>(+0,10 pt)</b></td></tr>
        </table>
 
     <div style="page-break-after: always;"></div>
@@ -61,22 +62,22 @@ Puntaje total: 6 pt. Justifique sus respuestas e indique unidades.
 
     1. Determine el valor de $v_s$ en estado estacionario. (0,70 pt)
 
-       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_low_pass_2_poles.png" width="450">
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_pasabanda_dos_polos.png" width="450">
 
-       <table width="100%" height="328">
-       <tr><td valign="top">En DC los capacitores son circuitos abiertos y $V_-=V_+=0$. Por tanto, $i=\frac{150\ mV}{R_1+R_2}$ y $v_s(\infty)=-R_3i=-\frac{82}{6.8+6.8}\,150\ mV\approx-0.904\ V$, dentro de los rieles de alimentación. <b>(+0,70 pt)</b></td></tr>
+       <table width="100%" height="523">
+       <tr><td valign="top">En estado estacionario, $C_1$ y $C_2$ son circuitos abiertos. $C_1$, ahora en serie con la entrada, impide el paso de corriente continua desde $v_i$. Con $R_1$ a tierra y $V_-=0$, resulta $V_x=0$. No fluye corriente por $R_2$ ni por la entrada del operacional; por LKC tampoco fluye corriente por $R_3$. Por tanto, $v_s(\infty)=0\ V$. <b>(+0,70 pt)</b></td></tr>
        </table>
 
        <div style="page-break-after: always;"></div>
 
-    2. Estime el tiempo transcurrido desde $t=0$ para que $v_s$ alcance el 95 % de su valor en estado estacionario. Justifique la estimación. (1,30 pt)
+    2. Estime cuánto tiempo transcurre desde que $|v_s|$ alcanza su máximo hasta que disminuye al 5 % de esa magnitud máxima. Justifique la estimación. (1,30 pt)
 
        Operacional ideal, alimentado con $\pm5\ V$; $R_1=R_2=6.8\ k\Omega$, $R_3=82\ k\Omega$, $C_1=4.7\ \mu F$ y $C_2=3.3\ nF$. El circuito parte del reposo y recibe un escalón de $150\ mV$ en $t=0$.
 
-       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_low_pass_2_poles.png" width="450">
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_pasabanda_dos_polos.png" width="450">
 
-       <table width="100%" height="322">
-       <tr><td valign="top">$V_x$: nodo común a $R_1$, $R_2$, $C_1$; $V_-=0$, $i_-=0$. Condiciones iniciales nulas.<br>LKC en $V_x$: $\frac{V_x-V_i}{R_1}+sC_1V_x+\frac{V_x}{R_2}=0$, luego $V_i=(1+\frac{R_1}{R_2}+sR_1C_1)V_x$.<br>LKC en la entrada inversora: $-\frac{V_x}{R_2}-\frac{V_s}{R_3}-sC_2V_s=0$, luego $V_x=-\frac{R_2}{R_3}(1+sR_3C_2)V_s$.<br>Al sustituir: $V_i=-\frac{R_1+R_2+sR_1R_2C_1}{R_3}(1+sR_3C_2)V_s$.<br>Así, $H(s)=-\frac{R_3}{(R_1+R_2+sR_1R_2C_1)(1+sR_3C_2)}=\frac{-6.02941}{(1+0.01598s)(1+0.0002706s)}$. <b>(+0,50 pt)</b><br>Los polos dan $\tau_1=15.98\ ms$ y $\tau_2=0.2706\ ms$. Como $\tau_1/\tau_2\approx59.1$, domina $\tau_1$. Con el formulario, $t_{95}\approx3\tau_1=47.94\ ms\approx48\ ms$ (aproximación por polo dominante). <b>(+0,80 pt)</b></td></tr>
+       <table width="100%" height="517">
+       <tr><td valign="top">$V_x$: unión de $C_1$, $R_1$, $R_2$; $V_-=0$, $i_-=0$. Condiciones iniciales nulas.<br>LKC en $V_x$: $sC_1(V_x-V_i)+\frac{V_x}{R_1}+\frac{V_x}{R_2}=0$.<br>LKC en la entrada inversora: $-\frac{V_x}{R_2}-(\frac{1}{R_3}+sC_2)V_s=0$; así, $V_x=-\frac{R_2}{R_3}(1+sR_3C_2)V_s$.<br>Al eliminar $V_x$: $H(s)=\frac{-R_3R_1C_1s}{(R_1+R_2+sR_1R_2C_1)(1+sR_3C_2)}$.<br>Numéricamente, $H(s)=\frac{-12.05882\,(0.01598s)}{(1+0.01598s)(1+0.0002706s)}$. <b>(+0,50 pt)</b><br>Los polos dan $\tau_1=15.98\ ms$ y $\tau_2=0.2706\ ms$; $\tau_1/\tau_2\approx59.1$. Tras el breve transitorio rápido, domina el decaimiento con $\tau_1$. Un 5 % remanente corresponde aproximadamente a $3\tau_1$: desde el máximo, $\Delta t\approx47.94\ ms\approx48\ ms$. <b>(+0,80 pt)</b></td></tr>
        </table>
 
     <div style="page-break-after: always;"></div>
@@ -114,7 +115,6 @@ Respuesta a escalón de un sistema de primer orden, inicialmente en reposo:
 | $3\tau$ | 95,0 % |
 | $4\tau$ | 98,2 % |
 | $5\tau$ | 99,3 % |
-
 <div style="page-break-before: always;"></div>
 
 ### Instrucciones para asignación de notas:
