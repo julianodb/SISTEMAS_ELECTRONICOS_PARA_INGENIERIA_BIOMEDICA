@@ -40,12 +40,16 @@ Justifique sus respuestas e indique unidades.
 
     <div style="page-break-after: always;"></div>
 
-3. Para el circuito mostrado, determine el voltaje regulado $v_o$.  Considere $v_i=9\ V$, $R_z=1\ k\Omega$, $V_Z=2.5\ V$ y $R_1=R_2=12\ k\Omega$. El operacional es ideal, se alimenta entre 0 y $9\ V$ y la carga consume $50\ mA$. Suponga que el zener está en ruptura y que existe margen suficiente para regular. (1 pt)
+3. El circuito siguiente se alimenta con $10\ V$. Considere $R_1=3.3\ k\Omega$, $R_2=10\ k\Omega$ y $C_1=10\ \mu F$. El NMOS está polarizado en saturación. Sus valores de polarización en **corriente continua (DC)**, en ausencia de señal alterna, son $I_{D,Q}=2\ mA$ y $V_{GS,Q}=3.4\ V$. Sus parámetros son $V_{GS(th)}=1.4\ V$ y $k=0.50\ mA/V^2$.
 
-    <img src="https://julianodb.github.io/electronic_circuits_diagrams/ldo_pmos.png" width="400">
+    **Se cumple la condición de pequeñas señales.** En la frecuencia de trabajo, considere $C_1$ un cortocircuito para la señal alterna y use el modelo de pequeñas señales visto en clases. Incluya la corriente que circula por $R_2$.
 
-    <table width="100%" height="466">
-    <tr><td valign="top">La entrada no inversora mide el divisor de salida: $V_+=v_o\frac{R_2}{R_1+R_2}$; la inversora recibe la referencia $V_-=V_Z=2.5\ V$. <b>(+0,35 pt)</b><br>Como hay realimentación negativa y operación lineal, $V_+=V_-$. Por tanto, $v_o\frac{R_2}{R_1+R_2}=V_Z$. <b>(+0,35 pt)</b><br>$v_o=V_Z\frac{R_1+R_2}{R_2}=2.5\frac{12+12}{12}=5.00\ V$. <b>(+0,30 pt)</b></td></tr>
+    Estime la amplitud pico de la componente alterna de $v_o$ cuando $v_i(t)=20\sin(2\pi\,1000t)\ mV$, con $t$ en segundos. (1 pt)
+
+    <img src="https://julianodb.github.io/electronic_circuits_diagrams/mosfet_amplifier.png" width="300">
+
+    <table width="100%" height="382">
+    <tr><td valign="top">Para señal alterna, la alimentación constante equivale a tierra y $C_1$ es un corto. La fuente del NMOS está a tierra; por tanto, $\Delta V_{GS}=\Delta v_i$. <b>(+0,20 pt)</b><br>$g_m=2k(V_{GS,Q}-V_{GS(th)})=2(0.50)(3.4-1.4)=2.00\ mA/V=2.00\ mS$. <b>(+0,20 pt)</b><br>La corriente por $R_2$ se incluye en LKC del drenador: $\frac{\Delta v_o}{R_1}+\frac{\Delta v_o-\Delta v_i}{R_2}+g_m\Delta v_i=0$. <b>(+0,35 pt)</b><br>Al despejar, $A_V=\frac{1/R_2-g_m}{1/R_1+1/R_2}=\frac{0.100-2.000}{0.30303+0.100}\approx-4.71\ V/V$. Las conductancias se expresan en mS. <b>(+0,15 pt)</b><br>La amplitud pico de entrada es $20\ mV$, de modo que la amplitud pico de la componente alterna de salida es $\widehat v_o=|A_V|\,20\ mV\approx94.3\ mV$. <b>(+0,10 pt)</b> Esta oscilación se superpone al nivel de corriente continua de salida, $V_{o,Q}=10-R_1I_{D,Q}=3.4\ V$.</td></tr>
     </table>
 
     <div style="page-break-after: always;"></div>
@@ -78,10 +82,13 @@ NMOS de enriquecimiento, con $I_G=0$:
 
 $$ V_{GS}=V_G-V_S \qquad V_{DS}=V_D-V_S $$
 
-Operacional ideal con realimentación negativa y operación lineal: $V_+=V_-$, $i_+=i_-=0$.
+Modelo de pequeñas señales del NMOS en saturación:
+
+$$ \Delta I_D=g_m\Delta V_{GS} \qquad g_m=g_{FS}=2k(V_{GS,Q}-V_{GS(th)}) $$
+
+$$ A_V=\frac{\Delta v_o}{\Delta v_i} $$
 
 $$ P=VI \qquad \eta=\frac{P_{\mathrm{carga}}}{P_{\mathrm{entrada}}} $$
-
 <div style="page-break-before: always;"></div>
 
 ### Instrucciones para asignación de notas
