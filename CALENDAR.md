@@ -74,13 +74,13 @@
 |Sem |Lun |Mar       |Mie |Jue        |Vie |Sab |Dom |
 |:-: |:-: |:-:       |:-: |:-:        |:-: |:-: |:-: |
 |    |  1 |  2       |  3 |  4        |  5 |  6 |  7 |
-|    |    | RR       | RR | RR        | RR |    |    |
+|    | RR | RR       | RR | RR        | RR |    |    |
 |    |  8 |  9       | 10 | 11        | 12 | 13 | 14 |
-|    |    | RR       | RR | RR        | RR |    |    |
+|    | RR | RR       | RR | RR        | RR |    |    |
 |    | 15 | 16       | 17 | 18        | 19 | 20 | 21 |
-|    |    | RR       | RR | RR        | RR |    |    |
+|    | RR | RR       | RR | RR        | RR |    |    |
 |    | 22 | 23       | 24 | 25        | 26 | 27 | 28 |
-|    |    | RR       | RR | RR        | RR |    |    |
+|    | RR | RR       | RR | RR        | RR |    |    |
 
 ## MARZO / 2026
 
