@@ -32,3 +32,23 @@ El profesor dispondrá del equipamiento de prueba y verificará:
 - **Placa 3:** la salida regulada de 5 V y el funcionamiento de los jumpers, las señales de configuración y sus LEDs indicadores, según T4 y T5.
 
 **No se solicita informe ni tabla de mediciones.** La evaluación considera el montaje y funcionamiento de **al menos una placa de cada tipo por grupo**. Prioricen completar y corregir estas dos placas; si queda tiempo, avancen en las unidades adicionales del grupo.
+
+## Circuitos y placas
+
+Im?genes exportadas desde Fusion 360. Las vistas TOP y BOTTOM muestran cada placa desde la cara indicada, con sus pistas y referencias de componentes. Utilicen los valores finales de sus trabajos para el montaje.
+
+### Placa 2: visualizador
+
+![Esquem?tico de la placa 2](../img/F2_placa2_sch.png)
+
+| TOP: cara superior | BOTTOM: cara inferior |
+|---|---|
+| ![Vista TOP de la placa 2](../img/F2_placa2_top.png) | ![Vista BOTTOM de la placa 2](../img/F2_placa2_bottom.png) |
+
+### Placa 3: fuente y configuraci?n
+
+![Esquem?tico de la placa 3](../img/F2_placa3_sch.png)
+
+| TOP: cara superior | BOTTOM: cara inferior |
+|---|---|
+| ![Vista TOP de la placa 3](../img/F2_placa3_top.png) | ![Vista BOTTOM de la placa 3](../img/F2_placa3_bottom.png) |
