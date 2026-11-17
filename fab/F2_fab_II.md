@@ -39,7 +39,7 @@ Im?genes exportadas desde Fusion 360. Las vistas TOP y BOTTOM muestran cada plac
 
 ### Placa 2: visualizador
 
-![Esquem?tico de la placa 2](../img/F2_placa2_sch.png)
+![Esquemático de la placa 2](../img/F2_placa2_sch.png)
 
 | TOP: cara superior | BOTTOM: cara inferior |
 |---|---|
@@ -47,7 +47,7 @@ Im?genes exportadas desde Fusion 360. Las vistas TOP y BOTTOM muestran cada plac
 
 ### Placa 3: fuente y configuraci?n
 
-![Esquem?tico de la placa 3](../img/F2_placa3_sch.png)
+![Esquemático de la placa 3](../img/F2_placa3_sch.png)
 
 | TOP: cara superior | BOTTOM: cara inferior |
 |---|---|
