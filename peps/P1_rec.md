@@ -1,47 +1,117 @@
-# <img src="https://julianodb.github.io/SISTEMAS_ELECTRONICOS_PARA_INGENIERIA_BIOMEDICA/img/logo_fing.png?raw=true" align="right" height="45"> Sistemas Electrónicos 2023/01
-## Prueba Escrita 1 - Recuperativa
+<!-- Impresión: papel Carta (Letter), escala 100 %, márgenes de 15 mm, sin encabezados/pies del navegador. -->
+# <img src="https://julianodb.github.io/SISTEMAS_ELECTRONICOS_PARA_INGENIERIA_BIOMEDICA/img/logo_fing.png?raw=true" align="right" height="45"> Sistemas Electrónicos 2026/02
+## Prueba Escrita 1 — Recuperativa
 
-1. El fabricante de cierto diodo asegura que el voltaje de polarización en directa típico es $V_F = 0.7\ V$. Conteste las preguntas a continuación para comprobar en que rango de corrientes dicha aproximación es "buena". Consideraremos una aproximación "buena" si el valor real del voltaje no difiere por más de 10% del valor asumido. Suponga que $I_S=1\ pA$ y $n=1$. Suponga también que la temperatura es $T=300\ K$. 
-   1. Calcule la corriente mínima $I_{D_{min}}$ con la cual la aproximación es "buena". Es decir, calcule $I_D$ cuando $V_D$ es 10% menor, $V_D = 0.9*0.7 = 0.63\ V$
-   1. Calcule la corriente máxima $I_{D_{max}}$ para la cual la aproximación es "buena". Es decir, calcule $I_D$ cuando $V_D$ es 10% mayor, $V_D = 1.1*0.7 = 0.77\ V$
-   1. Si en determinado circuito la corriente en directa en el diodo $I_D$ estará entre 50 mA y 5 A, ¿es la aproximación $V_D = 0.7\ V$ una buena aproximación ?
+Nombre: __________________________________________
 
-1. "Resolver un circuito" significa calcular los voltajes en todos los nodos del circuito y las corrientes en cada uno de sus componentes. Asumiendo que $V_D = 0.7\ V$ cuando los diodos están polarizados en directa y $I_D=0$ cuando están polarizados en inversa, resuelva los siguientes circuitos:
-   
-   1. Datos: $V_{CC}=12\ V$, $R_1=2\ k\Omega$ y $R_2=2\ k\Omega$
+Puntaje total: 6 pt. Justifique sus respuestas e indique unidades.
 
-      <img src="https://julianodb.github.io/electronic_circuits_diagrams/battery_diode_2R.png" width="200">
-   
-   1. Datos: $V_{CC}=12\ V$, $R_3=3\ k\Omega$, $R_4=2\ k\Omega$, $R_5=1\ k\Omega$
+1. Un equipo de adquisición dispone de tres amplificadores para amplificar la señal de un sensor. Se desea comparar los órdenes **1, 2, 3** y **3, 2, 1**. Para **cada configuración por separado**, calcule la ganancia respecto de $v_S$ y el voltaje de salida. Determine cuál de los dos órdenes permite obtener mayor amplificación. Suponga operación lineal. (2 pt)
 
-      <img src="https://julianodb.github.io/electronic_circuits_diagrams/battery_2diode_3R.png" width="200">
+    - Sensor y carga: $R_S=68\ k\Omega$, $v_S=0.8\ mV$ y $R_L=10\ k\Omega$.
+    - Amplificador 1: $R_{i1}=22\ k\Omega$, $R_{o1}=100\ \Omega$, $A_{V_{NL1}}=12$.
+    - Amplificador 2: $R_{i2}=100\ k\Omega$, $R_{o2}=1\ k\Omega$, $A_{V_{NL2}}=8$.
+    - Amplificador 3: $R_{i3}=1\ M\Omega$, $R_{o3}=10\ k\Omega$, $A_{V_{NL3}}=6$.
 
-1. Calcule $V_o$ en el siguiente circuito, cuando el valor de $V_i$ es el señalado en cada ítem. Para cada ítem, calcule también $\beta_{forzado}$ si el transistor está operando en modo saturado, o $V_{CE}$ si está operando en modo activo. Asuma $V_{CC}=12\ V$, $R_B= 68\ k\Omega$, $R_C= 1\ k\Omega$, $\beta = 100$, $V_{CE_{SAT}} = 0.3\ V$ y $V_{BE} =0.7\ V$ cuando la unión base-emisor está polarizada en directa.
-   1. $V_i = 0\ V$
-   1. $V_i = 6\ V$
-   1. $V_i = 12\ V$
-   
-      <img src="https://julianodb.github.io/electronic_circuits_diagrams/npn_inverter.png" width="200">
+    1. Configuración 1: orden 1, 2, 3 desde el sensor hacia la carga. (1 pt)
 
-2. Para el siguiente circuito de amplificador en emisor común, calcule lo que se pide. Asuma $V_{CC} = 10\ V$, $R_1= 16\ k\Omega$, $R_2= 3.9\ k\Omega$, $R_C= 4.7\ k\Omega$, $R_E= 1\ k\Omega$, la temperatura $T=300\ K$, $\beta = 100$ ,$V_{CE_{SAT}} = 0.3\ V$ y $V_{BE} =0.7\ V$ cuando la unión base-emisor está polarizada en directa.
-   1. La corriente de colector de polarización $I_{C_Q}$
-   2. La ganancia de voltaje $A_V$
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_amplificadores_123.png" width="550">
 
-      <img src="https://julianodb.github.io/electronic_circuits_diagrams/common_emitter.png" width="300"> 
+       <table width="100%" height="387">
+       <tr><td valign="top">&nbsp;</td></tr>
+       </table>
+
+       <div style="page-break-after: always;"></div>
+
+    2. Configuración 2: orden 3, 2, 1 desde el sensor hacia la carga. (1 pt)
+
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_amplificadores_321.png" width="550">
+
+       <table width="100%" height="744">
+       <tr><td valign="top">&nbsp;</td></tr>
+       </table>
+
+    <div style="page-break-after: always;"></div>
+
+2. Un sensor entrega $v_E$, una tensión proporcional a la amplitud del ECG del paciente (su envolvente). El circuito mostrado entrega una salida $u$ que permite detectar si ese nivel está por debajo de un umbral. OA1 es ideal y se alimenta entre 0 y $+5\ V$. Considere $R_A=180\ k\Omega$ y $R_B=20\ k\Omega$. (1 pt)
+
+
+    1. Determine el voltaje de salida $u$ para cada caso independiente: $v_E=0.35\ V$ y $v_E=0.75\ V$. (0,80 pt)
+
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_comparador_inversor.png" width="350">
+
+       <table width="100%" height="484">
+       <tr><td valign="top">&nbsp;</td></tr>
+       </table>
+
+       <div style="page-break-after: always;"></div>
+
+    2. Indique qué estado de la salida $u$ señala que la amplitud del ECG está por debajo del umbral. (0,20 pt)
+
+       OA1 es ideal y se alimenta entre 0 y $+5\ V$; $R_A=180\ k\Omega$ y $R_B=20\ k\Omega$. La entrada es $v_E$ y la salida es $u$.
+
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_comparador_inversor.png" width="350">
+
+       <table width="100%" height="478">
+       <tr><td valign="top">&nbsp;</td></tr>
+       </table>
+
+    <div style="page-break-after: always;"></div>
+
+3. El operacional del circuito siguiente es ideal, se alimenta con $+5\ V$ y $-5\ V$ y tiene la entrada no inversora conectada a tierra. Considere $R_1=R_2=6.8\ k\Omega$, $R_3=82\ k\Omega$, $C_1=4.7\ \mu F$ y $C_2=3.3\ nF$. Inicialmente, el circuito está en reposo, con $v_i=0\ V$. En $t=0$ se aplica un escalón de $150\ mV$. (2 pt)
+
+    1. Determine el valor de $v_s$ en estado estacionario. (0,70 pt)
+
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_pasabanda_dos_polos.png" width="450">
+
+       <table width="100%" height="523">
+       <tr><td valign="top">&nbsp;</td></tr>
+       </table>
+
+       <div style="page-break-after: always;"></div>
+
+    2. Estime cuánto tiempo transcurre desde que $|v_s|$ alcanza su máximo hasta que disminuye al 5 % de esa magnitud máxima. Justifique la estimación. (1,30 pt)
+
+       Operacional ideal, alimentado con $\pm5\ V$; $R_1=R_2=6.8\ k\Omega$, $R_3=82\ k\Omega$, $C_1=4.7\ \mu F$ y $C_2=3.3\ nF$. El circuito parte del reposo y recibe un escalón de $150\ mV$ en $t=0$.
+
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/P1_rec_pasabanda_dos_polos.png" width="450">
+
+       <table width="100%" height="517">
+       <tr><td valign="top">&nbsp;</td></tr>
+       </table>
+
+    <div style="page-break-after: always;"></div>
+
+4. Las derivaciones estándar de ECG son combinaciones de los voltajes de los electrodos que permiten observar la actividad eléctrica cardíaca desde distintas direcciones. $RA$ = Right Arm (brazo derecho), $LA$ = Left Arm (brazo izquierdo) y $LL$ = Left Leg (pierna izquierda). Con $R=33\ k\Omega$ y un operacional ideal en régimen lineal, obtenga la salida $aVL$ en función de esas entradas. (1 pt)
+
+   <img src="https://julianodb.github.io/electronic_circuits_diagrams/avl.png" width="340">
+
+   <table width="100%" height="530">
+   <tr><td valign="top">&nbsp;</td></tr>
+   </table>
+
+<div style="page-break-before: always;"></div>
 
 # Fórmulas
-$$ I_D = I_S \left( e^{\frac{V_D}{n V_T}} - 1 \right) $$
-$$ V_T = \frac{kT}{q}$$
 
-- $k$: Constante de Boltzmann. $k=1.38 * 10^{-23}\ J/K$
-- $q$: Carga del electrón. $q=1.6*10^{-19}\ C$
-$$I_E = I_C + I_B$$
-- en modo activo ($V_{CE} > V_{CE_{SAT}}$):
-$$I_C = \beta I_B $$
-- en modo saturado ($0 < \beta_{forzado} < \beta$):
-$$V_{CE} = V_{CE_{SAT}}$$
-$$I_C = \beta_{forzado} I_B $$
-- modelo híbrido-$\pi$ de pequeñas señales:
-$$r_{\pi} = \frac{\beta V_T}{I_{C_Q}}$$
-$$i_{C_{AC}} = \beta i_{B_{AC}} $$
-$$A_V = \frac{v_{o_{AC}}}{v_{i_{AC}}}$$
+Cortocircuito virtual, con realimentación negativa y operación lineal: $V_+=V_-$;
+
+corrientes de entrada de un operacional ideal: $i_+=i_-=0$.
+
+$$ i_C=C\frac{dv_C}{dt} \qquad Z_C(s)=\frac{1}{Cs} $$
+
+$$ H(s)=\frac{V_o(s)}{V_i(s)} \qquad \tau=-\frac{1}{Re\{p\}} $$
+
+Transición de un sistema de primer orden entre estados constantes:
+
+$$ v(t)=V_f+(V_0-V_f)e^{-t/\tau} $$
+
+Respuesta a escalón de un sistema de primer orden, inicialmente en reposo:
+
+| Tiempo | Porcentaje del valor en estado estacionario alcanzado |
+| :---: | :---: |
+| $\tau$ | 63,2 % |
+| $2\tau$ | 86,5 % |
+| $3\tau$ | 95,0 % |
+| $4\tau$ | 98,2 % |
+| $5\tau$ | 99,3 % |
