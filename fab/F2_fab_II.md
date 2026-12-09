@@ -3,7 +3,7 @@
 
 ## Objetivo
 
-Cada grupo fabricará **al menos una placa 2 (visualizador) y una placa 3 (fuente de alimentación y configuración)** del amplificador de instrumentación de ganancia programable diseñado durante el semestre. Utilizaremos las **PCB diseñadas en Fusion 360 y recibidas del fabricante**, con los valores de componentes definidos en los Trabajos 1 a 5.
+Cada grupo fabricará **al menos una placa 2 (visualizador) y una placa 3 (fuente de alimentación y configuración)** del amplificador de instrumentación de ganancia programable diseñado durante el semestre. Utilizaremos PCBs customizadas para los circuitos diseñados, en vez de stripboards, y los valores de componentes definidos en los Trabajos 1 a 5.
 
 El taller se centrará en identificar los componentes y aprender a soldar los de montaje superficial **por refusión**, según la [introducción de F2](F2_fab_II_intro.md). **Las pruebas de funcionamiento estarán a cargo del profesor.**
 
@@ -35,7 +35,7 @@ El profesor dispondrá del equipamiento de prueba y verificará:
 
 ## Circuitos y placas
 
-Im?genes exportadas desde Fusion 360. Las vistas TOP y BOTTOM muestran cada placa desde la cara indicada, con sus pistas y referencias de componentes. Utilicen los valores finales de sus trabajos para el montaje.
+Las vistas TOP y BOTTOM muestran cada placa desde la cara indicada, con sus pistas y referencias de componentes. Utilicen los valores finales de sus trabajos para el montaje.
 
 ### Placa 2: visualizador
 
@@ -45,7 +45,7 @@ Im?genes exportadas desde Fusion 360. Las vistas TOP y BOTTOM muestran cada plac
 |---|---|
 | ![Vista TOP de la placa 2](../img/F2_placa2_top.png) | ![Vista BOTTOM de la placa 2](../img/F2_placa2_bottom.png) |
 
-### Placa 3: fuente y configuraci?n
+### Placa 3: fuente y configuración
 
 ![Esquemático de la placa 3](../img/F2_placa3_sch.png)
 
