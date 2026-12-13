@@ -30,12 +30,12 @@ Justifique sus respuestas e indique unidades.
 
 2. Un indicador luminoso se controla mediante el circuito siguiente, alimentado con $5\ V$. El LED tiene una caída constante $V_F=2.0\ V$ y $R_1=150\ \Omega$. El NMOS tiene $V_{GS(th)}=1.5\ V$, $k=0.020\ A/V^2$ y $R_{DS(on)}=4\ \Omega$. La fuente que impone $v_i$ es ideal y la corriente de compuerta es nula.
 
-    Determine la corriente por el LED para cada caso independiente: $v_i=1\ V$, $v_i=2\ V$ y $v_i=5\ V$. Justifique la región de operación utilizada en cada caso. (2 pt)
+    Determine la corriente por el LED para cada caso independiente: $v_i=1\ V$, $v_i=1.55\ V$ y $v_i=5\ V$. Justifique la región de operación utilizada en cada caso. (2 pt)
 
     <img src="https://julianodb.github.io/electronic_circuits_diagrams/resistance_led_mosfet_2.png" width="175">
 
     <table width="100%" height="334">
-    <tr><td valign="top">La fuente está a tierra y la corriente de compuerta es nula: $V_{GS}=v_i$ e $I_{LED}=I_D$.<br>Para $v_i=1\ V$, $V_{GS}\lt1.5\ V$: el NMOS está en corte y $I_{LED}=0$. <b>(+0,50 pt)</b><br>Para $v_i=2\ V$ (véase la nota al corrector), suponiendo saturación: $I_D=0.020(2-1.5)^2=5.00\ mA$. <b>(+0,40 pt)</b><br>$V_{DS}=5-2-150(0.005)=2.25\ V\gt V_{GS}-V_{GS(th)}=0.50\ V$. Se confirma saturación y $I_{LED}=5.00\ mA$. <b>(+0,35 pt)</b><br>Para $v_i=5\ V$, suponiendo triodo: $I_D=\frac{5-2}{150+4}=19.48\ mA$. <b>(+0,40 pt)</b><br>$V_{DS}=4(0.01948)=0.0779\ V\lt5-1.5=3.50\ V$. Se confirma triodo y $I_{LED}=19.48\ mA$. <b>(+0,35 pt)</b></td></tr>
+    <tr><td valign="top">La fuente está a tierra y la corriente de compuerta es nula: $V_{GS}=v_i$ e $I_{LED}=I_D$.<br>Para $v_i=1\ V$, $V_{GS}\lt1.5\ V$: el NMOS está en corte y $I_{LED}=0$. <b>(+0,50 pt)</b><br>Para $v_i=1.55\ V$, suponiendo saturación: $I_D=0.020(1.55-1.5)^2=50.0\ \mu A$. <b>(+0,40 pt)</b><br>$V_{DS}=5-2-150(50\times10^{-6})=2.9925\ V\gt V_{GS}-V_{GS(th)}=0.050\ V$. Se confirma saturación y $I_{LED}=50.0\ \mu A$. La alternativa de triodo daría $V_{DS}=4\frac{5-2}{150+4}=0.0779\ V$, que supera $0.050\ V$ y no cumple la condición de triodo. <b>(+0,35 pt)</b><br>Para $v_i=5\ V$, suponiendo triodo: $I_D=\frac{5-2}{150+4}=19.48\ mA$. <b>(+0,40 pt)</b><br>$V_{DS}=4(0.01948)=0.0779\ V\lt5-1.5=3.50\ V$. Se confirma triodo y $I_{LED}=19.48\ mA$. <b>(+0,35 pt)</b></td></tr>
     </table>
 
     <div style="page-break-after: always;"></div>
@@ -98,7 +98,3 @@ Se aceptan desarrollos alternativos correctos. Los valores entre paréntesis con
 Por errores de cálculo se descuentan 0,05 pt; por errores conceptuales o de aplicación de fórmulas, 0,10 pt. Si corregir los errores permite obtener la respuesta correcta, se asigna el puntaje máximo menos los descuentos correspondientes. Para respuestas incompletas o con errores conceptuales, se suman los pasos correctos según los parciales de cada ejercicio.
 
 No se descuenta dos veces el mismo error ni se asignan puntajes negativos. Se reconocen los pasos posteriores realizados correctamente, aunque utilicen un resultado previo equivocado.
-
-### Nota al corrector: alternativa en la pregunta 2
-
-Con el valor de $R_{DS(on)}$ declarado sin restringirlo a un valor de $v_i$, el modelo del formulario también admite, para $v_i=2\ V$, la solución en triodo $I_D=(5-2)/(150+4)=19.48\ mA$, con $V_{DS}=0.0779\ V\lt0.50\ V$. Tanto esta solución como la de saturación satisfacen las condiciones de sus respectivos modelos. Acepte cualquiera de las dos con su verificación y aplique los mismos parciales; no se exige encontrar ambas. Esta falta de unicidad proviene de combinar la aproximación de resistencia constante en triodo con una ley cuadrática de saturación independiente.
