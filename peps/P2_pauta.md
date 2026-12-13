@@ -8,22 +8,22 @@ Justifique sus respuestas e indique unidades.
 
 1. Resuelva el circuito para **cada caso por separado**: indique los voltajes de los nodos respecto de tierra y las corrientes por los diodos y las resistencias, señalando sus sentidos. (2 pt)
 
-    1. Considere $V_{CC}=12\ V$, $R_3=3.3\ k\Omega$, $R_4=4.7\ k\Omega$, $R_5=2.2\ k\Omega$, $V_F=0.7\ V$ para ambos diodos y $V_Z=3.3\ V$. (1 pt)
+    1. Considere $V_{CC}=12\ V$, $R_6=3.3\ k\Omega$, $R_7=4.7\ k\Omega$, $R_8=2.2\ k\Omega$, $V_F=0.7\ V$ para ambos diodos y $V_Z=3.3\ V$. (1 pt)
 
-       <img src="https://julianodb.github.io/electronic_circuits_diagrams/battery_diode_zener_3R_alt3.png" width="280">
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/battery_diode_zener_3R_alt.png" width="280">
 
-       <table width="100%" height="365">
-       <tr><td valign="top">Sean $V_x$ el nodo entre $R_3$ y $R_4$, y $V_y$ el nodo sobre $D_2$. Con $D_2$ en directa y el zener en ruptura, $V_y=0.70\ V$ y $V_x=V_y+V_Z=4.00\ V$. Los otros nodos son tierra ($0\ V$) y alimentación ($12\ V$). <b>(+0,25 pt)</b><br>$I_{R_3}=\frac{12-4}{3.3\ k\Omega}=2.424\ mA$ desde la alimentación hacia $V_x$; $I_{R_4}=\frac{4}{4.7\ k\Omega}=0.851\ mA$ desde $V_x$ hacia tierra; $I_{R_5}=\frac{12-0.7}{2.2\ k\Omega}=5.136\ mA$ desde la alimentación hacia $V_y$. <b>(+0,30 pt: 0,10 por cada corriente con su sentido)</b><br>Por LKC, el zener conduce en inversa $I_Z=I_{R_3}-I_{R_4}=1.573\ mA$ desde $V_x$ hacia $V_y$ (cátodo a ánodo). <b>(+0,20 pt)</b><br>$I_{D_2}=I_{R_5}+I_Z=6.710\ mA$ desde $V_y$ hacia tierra. Ambas corrientes de diodo tienen el sentido supuesto. <b>(+0,25 pt)</b></td></tr>
+       <table width="100%" height="415">
+       <tr><td valign="top">Sean $V_x$ el nodo entre $D_3$, $R_6$ y $R_7$, y $V_y$ el nodo entre $R_8$, $R_7$ y el zener. Con $D_3$ en directa y el zener en ruptura, $V_x=12-0.7=11.30\ V$ y $V_y=3.30\ V$. Alimentación y tierra están a $12\ V$ y $0\ V$. <b>(+0,25 pt)</b><br>$I_{R_6}=\frac{11.3}{3.3\ k\Omega}=3.424\ mA$, desde $V_x$ hacia tierra; $I_{R_7}=\frac{11.3-3.3}{4.7\ k\Omega}=1.702\ mA$, desde $V_x$ hacia $V_y$; $I_{R_8}=\frac{12-3.3}{2.2\ k\Omega}=3.955\ mA$, desde la alimentación hacia $V_y$. <b>(+0,30 pt: 0,10 por cada corriente con su sentido)</b><br>Por LKC en $V_y$, $I_Z=I_{R_8}+I_{R_7}=5.657\ mA$, desde $V_y$ hacia tierra (cátodo a ánodo). <b>(+0,20 pt)</b><br>Por LKC en $V_x$, $I_{D_3}=I_{R_6}+I_{R_7}=5.126\ mA$, desde la alimentación hacia $V_x$. Las corrientes de diodo confirman los estados supuestos. <b>(+0,25 pt)</b></td></tr>
        </table>
 
        <div style="page-break-after: always;"></div>
 
-    2. Resuelva nuevamente el circuito, ahora con $V_{CC}=3\ V$. Este caso es independiente del anterior. Use $R_3=3.3\ k\Omega$, $R_4=4.7\ k\Omega$, $R_5=2.2\ k\Omega$, $V_F=0.7\ V$ para ambos diodos y $V_Z=3.3\ V$. Indique los voltajes de los nodos y las corrientes con sus sentidos. (1 pt)
+    2. Resuelva nuevamente el circuito, ahora con $V_{CC}=3\ V$. Este caso es independiente del anterior. Use $R_6=3.3\ k\Omega$, $R_7=4.7\ k\Omega$, $R_8=2.2\ k\Omega$, $V_F=0.7\ V$ para ambos diodos y $V_Z=3.3\ V$. Indique los voltajes de los nodos y las corrientes con sus sentidos. (1 pt)
 
-       <img src="https://julianodb.github.io/electronic_circuits_diagrams/battery_diode_zener_3R_alt3.png" width="280">
+       <img src="https://julianodb.github.io/electronic_circuits_diagrams/battery_diode_zener_3R_alt.png" width="280">
 
-       <table width="100%" height="590">
-       <tr><td valign="top">El zener está bloqueado y $D_2$ conduce en directa. El nodo $V_x$ entre $R_3$ y $R_4$ vale $V_x=3\frac{4.7}{3.3+4.7}=1.7625\ V$; el nodo $V_y$ sobre $D_2$ vale $0.70\ V$. Tierra está a $0\ V$ y la alimentación a $3\ V$. <b>(+0,30 pt)</b><br>$I_{R_3}=I_{R_4}=\frac{3}{(3.3+4.7)\ k\Omega}=0.375\ mA$, desde la alimentación, por $V_x$, hacia tierra. $I_{R_5}=\frac{3-0.7}{2.2\ k\Omega}=1.045\ mA$, desde la alimentación hacia $V_y$. <b>(+0,30 pt: 0,10 por cada resistencia, con su sentido)</b><br>$I_Z=0$: el voltaje ánodo-cátodo del zener es $V_y-V_x=-1.0625\ V$, entre $-3.3\ V$ y $0.7\ V$. <b>(+0,20 pt)</b><br>$I_{D_2}=I_{R_5}=1.045\ mA$, desde $V_y$ hacia tierra. <b>(+0,20 pt)</b></td></tr>
+       <table width="100%" height="618">
+       <tr><td valign="top">El zener está bloqueado y $D_3$ conduce en directa. Así, $V_x=3-0.7=2.30\ V$. Por LKC en $V_y$, $\frac{3-V_y}{R_8}=\frac{V_y-2.3}{R_7}$; luego $V_y=\frac{3R_7+2.3R_8}{R_7+R_8}=2.777\ V$. Alimentación y tierra están a $3\ V$ y $0\ V$. <b>(+0,30 pt)</b><br>$I_{R_6}=\frac{2.3}{3.3\ k\Omega}=0.697\ mA$, desde $V_x$ hacia tierra; $I_{R_8}=\frac{3-2.3}{(2.2+4.7)\ k\Omega}=0.1014\ mA$, desde la alimentación hacia $V_y$; $I_{R_7}=0.1014\ mA$, desde $V_y$ hacia $V_x$. <b>(+0,30 pt: 0,10 por cada corriente con su sentido)</b><br>$I_Z=0$: su voltaje ánodo-cátodo es $-V_y=-2.777\ V$, entre $-3.3\ V$ y $0.7\ V$. <b>(+0,20 pt)</b><br>Por LKC en $V_x$, $I_{D_3}=I_{R_6}-I_{R_7}=0.5955\ mA$, desde la alimentación hacia $V_x$, consistente con conducción en directa. <b>(+0,20 pt)</b></td></tr>
        </table>
 
     <div style="page-break-after: always;"></div>
